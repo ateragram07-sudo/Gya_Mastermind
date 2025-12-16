@@ -22,6 +22,7 @@ public class AnswerGenerator {
     public static void main(String[] args) {
         AnswerGenerator answerGenerator = new AnswerGenerator();
         answerGenerator.genereraSvar(4);
+        System.out.println("ALVA!");
 
 
     }
